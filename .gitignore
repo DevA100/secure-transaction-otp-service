@@ -1,0 +1,19 @@
+# Visual Studio temporary files
+.vs/
+*.user
+*.suo
+*.vcxproj.user
+
+# Build output
+bin/
+obj/
+
+# Local configuration files
+appsettings.json
+appsettings.Development.json
+
+# Logs
+*.log
+
+# Database / data files
+*.db

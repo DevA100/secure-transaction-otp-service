@@ -1,0 +1,9 @@
+﻿using System.Threading.Tasks;
+
+namespace OTP.Services.Interface
+{
+    public interface ISmsService
+    {
+        Task SendSmsAsync(string phone, string message);
+    }
+}
